@@ -76,6 +76,7 @@ My LeetCode problem solutions in Java — DSA practice and interview prep.
 | [0503-next-greater-element-ii](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0621-task-scheduler](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0621-task-scheduler/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0704-binary-search](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0724-find-pivot-index/) | Easy |
@@ -290,6 +291,7 @@ My LeetCode problem solutions in Java — DSA practice and interview prep.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0567-permutation-in-string](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/Shauryakamal/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
